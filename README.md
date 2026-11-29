@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  **[🌐 LIVE WEBSITE PREVIEW](https://tangerine-arithmetic-c83649.netlify.app/)**  
+  **[🌐 LIVE WEBSITE PREVIEW](https://6b0bc7bef7d81fb8a794c057--tangerine-arithmetic-c83649.netlify.app/)**  
   **[💻 GITHUB REPOSITORY](https://github.com/meesam-ali-sherazi/python-smart-life-planner)**
 </p>
 
