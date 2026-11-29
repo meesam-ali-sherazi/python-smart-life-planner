@@ -33,7 +33,7 @@ The project demonstrates practical Python programming, Object-Oriented Programmi
 ## 🌐 Live Website Preview
 
 <p align="center">
-  <a href="https://meesam-ali-sherazi.github.io/python-smart-life-planner/">
+  <a href="https://smart-life-planner-xi.vercel.app/">
     <img src="https://img.shields.io/badge/OPEN-LIVE%20WEBSITE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Live Website">
   </a>
 </p>
