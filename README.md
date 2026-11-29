@@ -14,8 +14,7 @@
   <img src="https://img.shields.io/badge/Website-GitHub%20Pages-brightgreen?logo=github" alt="GitHub Pages">
 </p>
 
-<p align="center">
-  **[🌐 LIVE WEBSITE PREVIEW](https://smart-life-planner-xi.vercel.app/)**  
+<p align="center"> 
   **[💻 GITHUB REPOSITORY](https://github.com/meesam-ali-sherazi/python-smart-life-planner)**
 </p>
 
