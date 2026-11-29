@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  **[🌐 LIVE WEBSITE PREVIEW](https://claude.ai/artifact/2896nbKKy1CXxc7wySYBAT)**  
+  **[🌐 LIVE WEBSITE PREVIEW](https://smart-life-planner-xi.vercel.app/)**  
   **[💻 GITHUB REPOSITORY](https://github.com/meesam-ali-sherazi/python-smart-life-planner)**
 </p>
 
